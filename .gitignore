@@ -1,0 +1,48 @@
+# 备份目录（已删除备份功能，使用 Git 进行版本控制）
+backups/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 日志文件
+logs/*.log
+*.log
+
+# 用户数据和敏感信息
+user_files/secure_data/
+*.dat
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 测试和临时文件
+.pytest_cache/
+.coverage
+htmlcov/
+*.tmp
+*.temp
+
+# Anki 相关
+meta.json
+.dev_version
+
+# 构建产物
+*.ankiaddon
+
+# 运行期缓存/用户生成文件（不纳入版本控制）
+user_files/duplicate_detection/processing_history.json
+

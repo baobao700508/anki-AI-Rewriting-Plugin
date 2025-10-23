@@ -1,0 +1,24 @@
+{
+    "api_keys": {
+        "openai": "",
+        "anthropic": "",
+        "google": ""
+    },
+    "default_model": "gpt-4",
+    "system_prompt": "你是一个专业的英语学习助手。请分析以下Anki卡片内容，并提供以下优化建议：\n\n1. 词汇分析：识别关键词汇和短语\n2. 语法要点：指出重要的语法结构\n3. 学习建议：提供记忆和理解的技巧\n4. 相关例句：给出2-3个相关的例句",
+    "max_retries": 3,
+    "timeout": 30,
+    "auto_save_logs": true,
+    "ui_settings": {
+        "window_width": 800,
+        "window_height": 600,
+        "log_panel_height": 200
+    },
+    "user_preferences": {
+        "last_selected_model": "",
+        "last_source_deck": "",
+        "last_target_deck": "",
+        "last_note_type": "",
+        "enable_lazy_cleanup": true
+    }
+}
